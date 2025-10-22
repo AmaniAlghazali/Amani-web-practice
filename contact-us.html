@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact us</title>
+    <link rel="stylesheet" href="./css/nav.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="one">
+        <img
+          class="img"
+          src="./images/icon-logon.png"
+          alt="Something wrong !"
+        />
+        <h1>Amani Alghazali</h1>
+      </div>
+      <div class="dropdown">
+        <ul class="list_items">
+          <li><a href="design_form.html">Home</a></li>
+          <li><a href="products.html">Product</a></li>
+          <li><a href="about-us.html">About Us</a></li>
+          <li><a href="contact-us.html">Contact Us</a></li>
+
+          <li class="dropbtn">
+            <a href="blog.html">Blog ▼</a>
+            <div class="dropdown-content">
+              <a href="#">Link 1</a>
+              <a href="#">Link 2</a>
+              <a href="#">Link 3</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <button class="btn">Can Ask Que</button>
+      </div>
+    </nav>
+    <section class="final">
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.017839781271!2d-122.41941528468137!3d37.77492977975945!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c5c2e1c0b%3A0x8e35e9f71fdfdf00!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1700000000000"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        >
+        </iframe>
+      </div>
+      <div class="info-item">
+        <h2 class="heading">Contuct Us</h2>
+        <p class="a">
+          We’d love to hear from you. Please fill out the form and we’ll be in
+          touch as soon as possible.
+        </p>
+        <form action="#" class="form-final">
+          <div class="input-txt">
+            <div>
+              <input type="text" placeholder="Name*" name="name" />
+              <input type="text" placeholder="Company Name" name="cname" />
+            </div>
+            <div>
+              <input type="number" placeholder="Phone Number*" name="phone" />
+              <input type="text" placeholder="Job Title*" name="jobTitle" />
+            </div>
+          </div>
+          <input type="email" placeholder="E-mail*" name="email" />
+
+          <textarea
+            placeholder="Message*"
+            name="msg"
+            class="textarea"
+          ></textarea>
+          <input type="submit" value="Send" />
+        </form>
+      </div>
+    </section>
+  </body>
+</html>
